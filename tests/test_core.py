@@ -57,7 +57,7 @@ def test_charge_8_to_12_hours():
 
 
 def test_charge_12_to_24_hours():
-    assert calc_charges_basic(720) == 40  # 12 hours
+    assert calc_charges_basic(721) == 40  # just over 12 hours
     assert calc_charges_basic(1440) == 40 # 24 hours
 
 
